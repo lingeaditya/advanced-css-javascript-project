@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Styling & JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Advanced Styling and JavaScript</h1>
+
+    <div class="container">
+
+        <div class="carousel">
+            <img id="carouselImage" src="https://picsum.photos/id/1015/800/400">
+
+            <div class="buttons">
+                <button onclick="prevImage()">Prev</button>
+                <button onclick="nextImage()">Next</button>
+            </div>
+        </div>
+
+        <div class="api-box">
+            <h2>Random Joke API</h2>
+            <p id="joke">Click the button to load a joke</p>
+            <button onclick="getJoke()">Get Joke</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
